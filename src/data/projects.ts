@@ -168,6 +168,24 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'd-hiquality',
+    name: 'Hi Quality Silencers',
+    logo: '/clients/hiquality.png',
+    category: 'dynamic',
+    description: 'ISO-certified OEM specification silencer manufacturer & professional DPF cleaning services with comprehensive automotive catalog and inquiry systems.',
+    url: 'https://www.hiquality.info/',
+    featured: true,
+  },
+  {
+    id: 'd-aladhwa',
+    name: 'AL ADHWA Studio',
+    logo: '/clients/aladhwa.png',
+    category: 'dynamic',
+    description: 'Sharjah-based photography, videography & teleprompter studio website showcasing creative visual portfolios, media production services, and booking management.',
+    url: 'https://www.aladhwastudio.com/',
+    featured: true,
+  },
+  {
     id: 'd-nicetools',
     name: 'Nice Tools',
     logo: '/clients/logo-removebg-preview (1).png',
@@ -194,6 +212,24 @@ export const projects: Project[] = [
   },
 
   // ─── E-COMMERCE ─────────────────────────────────────────────────
+  {
+    id: 'e-agadichoornam',
+    name: 'Agadi Choorna',
+    logo: '/clients/agadichoornam.png',
+    category: 'ecommerce',
+    description: 'Natural Ayurvedic weight gain powder e-commerce platform with herbal ingredient breakdowns, customer testimonials, and direct ordering checkout.',
+    url: 'https://www.agadichoornam.com/',
+    featured: true,
+  },
+  {
+    id: 'e-westernbakery',
+    name: 'Western Bakery',
+    logo: '/clients/westernbakery.png',
+    category: 'ecommerce',
+    description: 'Artisan bakery & gourmet kitchen storefront featuring artisanal breads, custom designer cakes, savory bakes, and streamlined online inquiries.',
+    url: 'https://www.westernbakery.in/',
+    featured: true,
+  },
   {
     id: 'e-newdelmon',
     name: 'Newdelmon',
@@ -226,7 +262,7 @@ export const projects: Project[] = [
     name: 'Branday',
     logo: '/clients/branday.png',
     category: 'dynamic',
-    description: 'Premium e-commerce platform for SR Flames luxury burner appliances with catalog management and payment integration.',
+    description: 'Dynamic fashion and lifestyle brand portal with curated collections and modern responsive design.',
     url: 'https://thebranday.com',
     featured: true,
   },

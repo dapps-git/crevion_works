@@ -192,5 +192,30 @@ export const clientsData: Client[] = [
     name: "Zendo",
     logo: "/clients/zendo.png",
     category: "static"
+  },
+  {
+    id: "c31",
+    name: "Hi Quality Silencers",
+    logo: "/clients/hiquality.png",
+    category: "dynamic"
+  },
+  {
+    id: "c32",
+    name: "Agadi Choorna",
+    logo: "/clients/agadichoornam.png",
+    category: "ecommerce"
+  },
+  {
+    id: "c33",
+    name: "AL ADHWA Studio",
+    logo: "/clients/aladhwa.png",
+    category: "dynamic"
+  },
+  {
+    id: "c34",
+    name: "Western Bakery",
+    logo: "/clients/westernbakery.png",
+    category: "ecommerce"
   }
 ];
+

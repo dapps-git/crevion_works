@@ -126,6 +126,14 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
     scaleClass = "scale-[0.9]";
   } else if (project.logo.toLowerCase().includes('modern-biotech') || project.logo.toLowerCase().includes('modernbiotech')) {
     scaleClass = "scale-[0.9]";
+  } else if (project.logo.toLowerCase().includes('hiquality')) {
+    scaleClass = "scale-[0.85]";
+  } else if (project.logo.toLowerCase().includes('agadichoornam')) {
+    scaleClass = "scale-[0.85]";
+  } else if (project.logo.toLowerCase().includes('aladhwa')) {
+    scaleClass = "scale-[0.88]";
+  } else if (project.logo.toLowerCase().includes('westernbakery')) {
+    scaleClass = "scale-[0.95]";
   }
 
   return (
@@ -297,22 +305,22 @@ export default function Home() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-0 sm:pt-2 pb-10 flex flex-col gap-6 sm:gap-14">
 
         {/* ═══ 1. LOGO TOP-LEFT + STATS CENTERED ═══ */}
-        <div className="relative pt-4 pb-5 border-b border-purple-100/30 flex flex-col items-center sm:block">
+        <div className="relative pt-3 pb-4 border-b border-purple-100/30 flex flex-col items-start sm:block">
 
           {/* Logo — top-left corner */}
-          <div className="relative w-48 h-[52px] mb-2 sm:absolute sm:top-3 sm:left-0 sm:mb-0 sm:w-56 sm:h-[58px] flex-shrink-0">
+          <div className="relative w-40 h-[44px] mb-1 sm:absolute sm:top-3 sm:left-0 sm:mb-0 sm:w-56 sm:h-[58px] flex-shrink-0">
             <Image
               src="/images/crevionads_logod.png"
               alt="CrevionAds"
               fill
               priority
-              className="object-contain object-center sm:object-left"
-              sizes="(max-width: 640px) 192px, 224px"
+              className="object-contain object-left"
+              sizes="(max-width: 640px) 160px, 224px"
             />
           </div>
 
           {/* Stats heading — centered */}
-          <div className="flex flex-col items-center gap-3 pt-1 sm:pt-4 w-full">
+          <div className="flex flex-col items-center gap-3 pt-0.5 sm:pt-4 w-full">
             {/* Stats row — centered */}
             <div className="flex items-center gap-5 sm:gap-8 justify-center flex-wrap">
               {[
