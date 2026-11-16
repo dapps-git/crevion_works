@@ -87,7 +87,9 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
                       project.logo.toLowerCase().includes('movex') ||
                       project.logo.toLowerCase().includes('danush') ||
                       project.logo.toLowerCase().includes('milemakers') ||
-                      project.logo.toLowerCase().includes('atom');
+                      project.logo.toLowerCase().includes('atom') ||
+                      project.logo.toLowerCase().includes('orientenergy') ||
+                      project.logo.toLowerCase().includes('qrkada');
   const isAquapool = project.logo.toLowerCase().includes('aquapool');
 
   // Balance logo sizes dynamically
@@ -134,6 +136,22 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
     scaleClass = "scale-[0.88]";
   } else if (project.logo.toLowerCase().includes('westernbakery')) {
     scaleClass = "scale-[0.95]";
+  } else if (project.logo.toLowerCase().includes('orientenergy')) {
+    scaleClass = "scale-[1.08]";
+  } else if (project.logo.toLowerCase().includes('qrkada')) {
+    scaleClass = "scale-[1.05]";
+  } else if (project.logo.toLowerCase().includes('smp')) {
+    scaleClass = "scale-[0.88]";
+  } else if (project.logo.toLowerCase().includes('decode')) {
+    scaleClass = "scale-[0.85]";
+  } else if (project.logo.toLowerCase().includes('logos')) {
+    scaleClass = "scale-[0.82]";
+  } else if (project.logo.toLowerCase().includes('sercher')) {
+    scaleClass = "scale-[0.85]";
+  } else if (project.logo.toLowerCase().includes('midway')) {
+    scaleClass = "scale-[0.92]";
+  } else if (project.logo.toLowerCase().includes('petals')) {
+    scaleClass = "scale-[0.88]";
   }
 
   return (

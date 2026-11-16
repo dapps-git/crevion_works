@@ -216,6 +216,54 @@ export const clientsData: Client[] = [
     name: "Western Bakery",
     logo: "/clients/westernbakery.png",
     category: "ecommerce"
+  },
+  {
+    id: "c35",
+    name: "Orient Energy",
+    logo: "/clients/orientenergy.png",
+    category: "dynamic"
+  },
+  {
+    id: "c36",
+    name: "Super Master Products",
+    logo: "/clients/smp.png",
+    category: "ecommerce"
+  },
+  {
+    id: "c37",
+    name: "Decode Auto Diagnosing Hub",
+    logo: "/clients/decode.png",
+    category: "static"
+  },
+  {
+    id: "c38",
+    name: "Qrkada",
+    logo: "/clients/qrkada.png",
+    category: "ecommerce"
+  },
+  {
+    id: "c39",
+    name: "Logos Books",
+    logo: "/clients/logos.png",
+    category: "ecommerce"
+  },
+  {
+    id: "c40",
+    name: "Searcher Footwear",
+    logo: "/clients/sercher.png",
+    category: "ecommerce"
+  },
+  {
+    id: "c41",
+    name: "Midway Kuzhimandhi",
+    logo: "/clients/midway.png",
+    category: "static"
+  },
+  {
+    id: "c42",
+    name: "Petals Peeled Garlic",
+    logo: "/clients/petals.png",
+    category: "static"
   }
 ];
 
