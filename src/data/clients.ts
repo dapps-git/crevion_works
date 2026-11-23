@@ -264,6 +264,12 @@ export const clientsData: Client[] = [
     name: "Petals Peeled Garlic",
     logo: "/clients/petals.png",
     category: "static"
+  },
+  {
+    id: "c43",
+    name: "Jack Rider Tours & Travels",
+    logo: "/clients/jackrider.png",
+    category: "dynamic"
   }
 ];
 

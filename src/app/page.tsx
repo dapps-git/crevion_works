@@ -89,7 +89,8 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
                       project.logo.toLowerCase().includes('milemakers') ||
                       project.logo.toLowerCase().includes('atom') ||
                       project.logo.toLowerCase().includes('orientenergy') ||
-                      project.logo.toLowerCase().includes('qrkada');
+                      project.logo.toLowerCase().includes('qrkada') ||
+                      project.logo.toLowerCase().includes('jackrider');
   const isAquapool = project.logo.toLowerCase().includes('aquapool');
 
   // Balance logo sizes dynamically
@@ -149,9 +150,11 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
   } else if (project.logo.toLowerCase().includes('sercher')) {
     scaleClass = "scale-[0.85]";
   } else if (project.logo.toLowerCase().includes('midway')) {
-    scaleClass = "scale-[0.92]";
+    scaleClass = "scale-[0.88]";
   } else if (project.logo.toLowerCase().includes('petals')) {
     scaleClass = "scale-[0.88]";
+  } else if (project.logo.toLowerCase().includes('jackrider')) {
+    scaleClass = "scale-[1.08]";
   }
 
   return (
