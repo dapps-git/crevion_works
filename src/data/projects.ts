@@ -51,11 +51,11 @@ export const projects: Project[] = [
   },
   {
     id: 's-midway',
-    name: 'Midway Kuzhimandhi',
+    name: 'Midway Mandi',
     logo: '/clients/midway.png',
     category: 'static',
-    description: 'Authentic pit-smoked Arabian Mandhi restaurant website in Kerala — traditional Kuzhimandhi, sizzling Alfaham platters, digital menu, and table reservations.',
-    url: 'https://midwaykuzhimandhi.vercel.app/',
+    description: 'Authentic luxury Arabian Mandi restaurant website — traditional pit-smoked Kuzhimandhi, sizzling Alfaham platters, digital menu, and table reservations.',
+    url: 'https://www.midwaymandi.com/',
     featured: true,
   },
   {

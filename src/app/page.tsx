@@ -79,18 +79,19 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
   const catLabel = categories.find(c => c.id === project.category)?.label ?? '';
 
   const isWhiteLogo = project.logo.toLowerCase().includes('milemakers') ||
-                      project.logo.toLowerCase().includes('movex') ||
-                      project.logo.toLowerCase().includes('branday');
+    project.logo.toLowerCase().includes('movex') ||
+    project.logo.toLowerCase().includes('branday');
 
   const isLargeLogo = project.logo.toLowerCase().includes('aquapool') ||
-                      project.logo.toLowerCase().includes('srflames') ||
-                      project.logo.toLowerCase().includes('movex') ||
-                      project.logo.toLowerCase().includes('danush') ||
-                      project.logo.toLowerCase().includes('milemakers') ||
-                      project.logo.toLowerCase().includes('atom') ||
-                      project.logo.toLowerCase().includes('orientenergy') ||
-                      project.logo.toLowerCase().includes('qrkada') ||
-                      project.logo.toLowerCase().includes('jackrider');
+    project.logo.toLowerCase().includes('srflames') ||
+    project.logo.toLowerCase().includes('movex') ||
+    project.logo.toLowerCase().includes('danush') ||
+    project.logo.toLowerCase().includes('milemakers') ||
+    project.logo.toLowerCase().includes('atom') ||
+    project.logo.toLowerCase().includes('orientenergy') ||
+    project.logo.toLowerCase().includes('qrkada') ||
+    project.logo.toLowerCase().includes('jackrider') ||
+    project.logo.toLowerCase().includes('cosmotech');
   const isAquapool = project.logo.toLowerCase().includes('aquapool');
 
   // Balance logo sizes dynamically
@@ -155,6 +156,8 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
     scaleClass = "scale-[0.88]";
   } else if (project.logo.toLowerCase().includes('jackrider')) {
     scaleClass = "scale-[1.08]";
+  } else if (project.logo.toLowerCase().includes('cosmotech')) {
+    scaleClass = "scale-[1.02]";
   }
 
   return (
@@ -172,7 +175,7 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
       onClick={() => isLive && window.open(project.url, '_blank', 'noopener,noreferrer')}
     >
       {/* No top accent bar */}
- 
+
       {/* Logo area — square proportioned */}
       <div className="relative flex items-center justify-center h-24 sm:h-48 p-3 sm:p-8 overflow-hidden border-b border-purple-100/30"
         style={{ background: 'linear-gradient(135deg, rgba(244,206,69,0.18) 0%, #FFFDF9 60%, rgba(244,206,69,0.08) 100%)' }}>
@@ -180,11 +183,11 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
         <div className={`relative w-full h-full mx-auto z-10 transition-all duration-500
                         group-hover:scale-[1.06] group-hover:drop-shadow-[0_4px_12px_rgba(52,31,96,0.06)]
                         ${isAquapool
-                          ? 'max-w-[155px] sm:max-w-[185px] max-h-[84px] sm:max-h-[96px]'
-                          : isLargeLogo
-                            ? 'max-w-[145px] sm:max-w-[170px] max-h-[76px] sm:max-h-[84px]'
-                            : 'max-w-[130px] sm:max-w-[150px] max-h-[64px] sm:max-h-[72px]'
-                        }`}>
+            ? 'max-w-[155px] sm:max-w-[185px] max-h-[84px] sm:max-h-[96px]'
+            : isLargeLogo
+              ? 'max-w-[145px] sm:max-w-[170px] max-h-[76px] sm:max-h-[84px]'
+              : 'max-w-[130px] sm:max-w-[150px] max-h-[64px] sm:max-h-[72px]'
+          }`}>
           <Image
             src={project.logo}
             alt={`${project.name} logo`}
@@ -405,11 +408,11 @@ export default function Home() {
                 >
                   <span className="block sm:hidden">
                     {cat.id === 'all' ? 'All' :
-                     cat.id === 'static' ? 'Static' :
-                     cat.id === 'dynamic' ? 'Dynamic' :
-                     cat.id === 'erp' ? 'ERP' :
-                     cat.id === 'mobile' ? 'Mobile' :
-                     cat.id === 'software' ? 'Software' : cat.label}
+                      cat.id === 'static' ? 'Static' :
+                        cat.id === 'dynamic' ? 'Dynamic' :
+                          cat.id === 'erp' ? 'ERP' :
+                            cat.id === 'mobile' ? 'Mobile' :
+                              cat.id === 'software' ? 'Software' : cat.label}
                   </span>
                   <span className="hidden sm:block">{cat.label}</span>
                 </button>
